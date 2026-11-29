@@ -20,43 +20,59 @@
   a { color:#1f5fd6; }
   footer { margin-top:48px; color:var(--muted); font-size:.92rem; }
   footer a { margin:0 8px; }
+  .game { display:flex; gap:18px; align-items:flex-start; }
+  .game .icon { width:96px; height:96px; border-radius:22px; flex:none; box-shadow:0 2px 8px rgba(0,0,0,.15); }
+  .game .body { flex:1; min-width:0; }
+  .live { display:inline-block; background:#1e9e57; color:#fff; font-weight:700; font-size:.8rem; padding:3px 10px; border-radius:99px; letter-spacing:.04em; }
+  .store { display:inline-block; background:#111; color:#fff !important; text-decoration:none; font-weight:600; padding:8px 16px; border-radius:10px; margin:4px 0 8px; }
+  @media (max-width:520px) { .game { flex-direction:column; } .game .icon { width:80px; height:80px; } }
 </style>
 </head>
 <body>
 <main>
   <img class="logo" src="/logo.png" alt="GS Arcade Games">
   <p class="tag">Juegos deportivos arcade · Arcade sports games</p>
-
   <section class="game">
-    <span class="soon">PRÓXIMAMENTE · COMING SOON</span>
+    <img class="icon" src="/icons/goal-passport.png" alt="Goal Passport">
+    <div class="body">
+    <span class="live">DISPONIBLE · AVAILABLE NOW</span>
     <h2>Goal Passport</h2>
+    <a class="store" href="https://apps.apple.com/app/id6829008649">Descargar en la App Store · Download on the App Store</a>
     <p>Fútbol arcade 6 contra 6 con selecciones de todo el mundo, súper tiros y un pasaporte que se llena de sellos. Para iPhone, iPad y Android.</p>
     <p>Arcade 6-a-side football with national teams from around the world, super shots and a passport that fills with stamps. For iPhone, iPad and Android.</p>
     <p><a href="/goal-passport/privacy/">Política de privacidad · Privacy policy</a></p>
+      </div>
   </section>
-
   <section class="game" style="margin-top:20px">
+    <img class="icon" src="/icons/ice-crown-hockey.png" alt="Ice Crown Hockey">
+    <div class="body">
     <span class="soon">PRÓXIMAMENTE · COMING SOON</span>
     <h2>Ice Crown Hockey</h2>
     <p>Hockey sobre hielo arcade: 32 clubes y 36 selecciones, temporada con playoffs, copas, shootouts y súper tiros. Para iPhone y iPad.</p>
     <p>Arcade ice hockey: 32 clubs and 36 national teams, a full season with playoffs, cups, shootouts and super shots. For iPhone and iPad.</p>
     <p><a href="/ice-crown-hockey/privacy/">Política de privacidad · Privacy policy</a></p>
+      </div>
   </section>
-
   <section class="game" style="margin-top:20px">
-    <span class="soon">PRÓXIMAMENTE · COMING SOON</span>
+    <img class="icon" src="/icons/loto-mahjong.png" alt="Loto Mahjong">
+    <div class="body">
+    <span class="live">DISPONIBLE · AVAILABLE NOW</span>
     <h2>Loto Mahjong</h2>
+    <a class="store" href="https://apps.apple.com/app/id6836411815">Descargar en la App Store · Download on the App Store</a>
     <p>Mahjong Solitario tranquilo: 120 niveles en 6 jardines, fichas grandes y claras, lotos por tiempo y una galería que se completa jugando. Para iPhone y iPad.</p>
     <p>Relaxing Mahjong Solitaire: 120 levels across 6 gardens, large clear tiles, lotuses for speed and a gallery you complete as you play. For iPhone and iPad.</p>
     <p><a href="/loto-mahjong/privacy/">Política de privacidad · Privacy policy</a> · <a href="/loto-mahjong/support/">Soporte · Support</a></p>
+      </div>
   </section>
-
   <section class="game" style="margin-top:20px">
+    <img class="icon" src="/icons/sky-spike.png" alt="Sky Spike Volleyball">
+    <div class="body">
     <span class="soon">PRÓXIMAMENTE · COMING SOON</span>
     <h2>Sky Spike Volleyball</h2>
     <p>Voleibol arcade 6 contra 6: selecciones y clubes masculinos y femeninos, liga con playoffs, Mundial, comentarista y estadísticas de cada partido. Para iPhone y iPad.</p>
     <p>Arcade 6v6 volleyball: men's and women's national teams and clubs, a league with playoffs, a World Cup, live commentary and match stats. For iPhone and iPad.</p>
     <p><a href="/sky-spike/privacy/">Política de privacidad · Privacy policy</a></p>
+      </div>
   </section>
 
   <footer>
